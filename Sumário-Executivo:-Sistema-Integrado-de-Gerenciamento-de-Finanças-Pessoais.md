@@ -16,3 +16,13 @@ O principal objetivo deste projeto é desenvolver um sistema integrado para o ge
 **Melhora da saúde financeira:** Com a visualização de todas suas receitas e gastos o sistema de gerenciamento de finanças facilita o controle de sua vida financeira para ter uma base sólida para alcançar seus objetivos de vida.
 
 **Interface Intuitiva:** Desenvolver uma interface intuitiva e responsiva, que possa ser facilmente utilizada por diferentes perfis de usuários, desde pessoas leigas no assunto até contadores.
+
+## Funcionalidades Principais
+
+**Cadastro e Gerenciamento de Receitas/Despesas:**
+
+Registro de receitas e despesas do usuário. Alerta para vencimento. Histórico de alterações. Relatório de juros pagos.
+
+Cadastro 
+
+## Metodologia Ágil para Desenvolvimento do Projeto:
