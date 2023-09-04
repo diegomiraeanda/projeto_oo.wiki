@@ -23,7 +23,21 @@ O principal objetivo deste projeto é desenvolver um sistema integrado para o ge
 
 Registro de receitas e despesas do usuário. Alerta para vencimento. Histórico de alterações. Relatório de juros pagos.
 
-Cadastro 
+**Orçamento:**
+
+A criação de orçamentos personalizados para rastrear e limitar gastos em categorias específicas, como alimentação, moradia, transporte, entretenimento, etc.
+
+**Acompanhamento de Investimentos:**
+
+A capacidade de rastrear o desempenho de investimentos, como ações, títulos, fundos mútuos e outros ativos, bem como calcular o retorno sobre o investimento (ROI).
+
+**Planejamento de Aposentadoria:**
+
+Ferramentas para calcular e planejar a economia para a aposentadoria, incluindo previsões de quanto dinheiro será necessário para atingir metas de aposentadoria.
+
+**Relatórios Financeiros:**
+
+A geração de relatórios detalhados que fornecem uma análise visual das finanças, incluindo gráficos, gráficos de pizza e tabelas. Os relatórios podem abranger períodos diários, semanais, mensais ou anuais.
 
 ## Metodologia Ágil para Desenvolvimento do Projeto:
 
