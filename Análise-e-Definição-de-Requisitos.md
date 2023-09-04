@@ -1,6 +1,6 @@
 A análise é uma etapa crucial no desenvolvimento do "Sistema Integrado de Gerenciamento de Finanças Pessoais". Durante essa fase, o escopo e os requisitos do projeto são claramente definidos para garantir que todas as necessidades sejam atendidas. Aqui estão alguns dos principais artefatos e resultados que podem ser derivados durante a análise:
 
-# Lista de Requisitos
+## Lista de Requisitos
 
 Este é um documento que enumera todos os requisitos do sistema. Para que o projeto seja considerado concluído, todos esses requisitos devem ser atendidos. No contexto do nosso sistema, alguns requisitos poderiam incluir:
 
